@@ -1,0 +1,24 @@
+{
+  "name": "Bunker Below — Underground Survival",
+  "short_name": "Bunker Below",
+  "description": "Dig, build, grow hydroponics, scavenge the ruins, and defend 5 underground cutaway shelters.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0f14",
+  "theme_color": "#0b0f14",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
