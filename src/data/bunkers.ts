@@ -99,7 +99,7 @@ export const BUNKERS: BunkerConfig[] = [
         icon: '🔐',
         initialLevel: 0,
         maxLevel: 5,
-        anchor: { x: 0.47, y: 0.83 },
+        anchor: { x: 0.35, y: 0.83 },
         revealZones: [{ x: 0.10, y: 0.74, w: 0.56, h: 0.23 }],
         fx: 'armory',
         fxAnchor: { x: 0.51, y: 0.83 },

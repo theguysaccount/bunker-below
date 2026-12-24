@@ -88,17 +88,16 @@ button {
 .sector-pill {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 4px 10px;
+  gap: 5px;
+  padding: 4px 9px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(34, 211, 238, 0.45);
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 700;
-  letter-spacing: 0.02em;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  letter-spacing: 0.01em;
+  min-width: 0;
+  line-height: 1.15;
 }
 
 .sector-dot {
@@ -219,10 +218,10 @@ button {
   gap: 5px;
   font-size: 11px;
   font-weight: 600;
+  line-height: 1.25;
   color: #e0f2fe;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .mission-spark {
@@ -1581,5 +1580,58 @@ button {
   }
   100% {
     transform: translate(0, 0);
+  }
+}
+
+@media (max-width: 360px) {
+  .top-hud {
+    padding: 4px 7px 5px;
+    gap: 4px;
+  }
+  .sector-pill {
+    font-size: 10.5px;
+    padding: 3px 7px;
+  }
+  .day-pill,
+  .threat-pill {
+    font-size: 10px;
+    padding: 3px 6px;
+  }
+  .res-pill {
+    padding: 3px 4px;
+    gap: 3px;
+  }
+  .res-emoji {
+    font-size: 13px;
+  }
+  .res-val {
+    font-size: 11.5px;
+  }
+  .res-rate {
+    font-size: 8.5px;
+  }
+  .mission-text {
+    font-size: 10px;
+  }
+  .blueprint-pin {
+    padding: 4px 6px;
+    gap: 4px;
+    max-width: 112px;
+  }
+  .pin-icon {
+    font-size: 13px;
+  }
+  .pin-label {
+    font-size: 9px;
+  }
+  .pin-cost {
+    font-size: 8.5px;
+  }
+  .bottom-dock {
+    padding: 4px 7px calc(env(safe-area-inset-bottom, 0px) + 6px);
+  }
+  .dock-btn {
+    padding: 5px 3px;
+    font-size: 10px;
   }
 }
